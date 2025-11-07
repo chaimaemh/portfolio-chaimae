@@ -1,0 +1,39 @@
+[
+  {
+    "title": "Refonte et digitalisation d’applications industrielles — Air France",
+    "category": "Full-Stack",
+    "description": "Migration d’applications Access vers des solutions web modernes pour la maintenance aéronautique. Développement complet Java / Angular, intégration Keycloak, conteneurisation Docker et suivi Agile via JIRA.",
+    "details": [
+      "Développement back-end avec Spring Boot : API REST, logique métier, migration de données PostgreSQL",
+      "Front-end Angular 17 : interfaces de gestion clients, contrats, réparations",
+      "Sécurisation avec Keycloak (rôles & authentification)",
+      "Conteneurisation des services avec Docker (Dev / Test / Prod)",
+      "Support Salesforce : suivi post-déploiement, corrections et améliorations"
+    ],
+    "tech": ["Java 17", "Spring Boot 2", "Angular 17", "PostgreSQL", "Keycloak", "Docker", "Salesforce", "UML", "JIRA"]
+  },
+  {
+    "title": "Application Web Full Stack — ESTIAM",
+    "category": "Front-end",
+    "description": "Projet académique visant à concevoir une application complète de gestion CRUD avec React et Java EE.",
+    "details": [
+      "Création de composants React JS pour le front-end",
+      "Développement d’une API REST avec Java EE & Spring Boot",
+      "Mise en place d’une base de données MongoDB et intégration via JPA",
+      "Déploiement sur Clever Cloud, Vercel et Render"
+    ],
+    "tech": ["React JS", "Java EE", "Spring Boot", "MongoDB", "API REST", "Postman", "Trello", "GitHub", "Agile SCRUM"]
+  },
+  {
+    "title": "Projet DevOps — Déploiement multi-applications avec Docker — ESTIAM",
+    "category": "DevOps",
+    "description": "Chef de projet DevOps : création d’une stack multi-services conteneurisée et sécurisée pour déploiement cloud.",
+    "details": [
+      "Mise en place d’une infrastructure Docker complète",
+      "Configuration d’un reverse proxy Nginx",
+      "Optimisation des Dockerfiles et publication sur Docker Hub",
+      "Documentation technique et schéma d’architecture"
+    ],
+    "tech": ["Docker", "Nginx", "GitHub Actions", "CI/CD", "Infrastructure as Code", "Docker Hub"]
+  }
+]

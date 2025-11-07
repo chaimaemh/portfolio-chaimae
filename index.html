@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chaimae Mouhda — Développeuse Full-Stack</title>
+
+
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@700&display=swap" rel="stylesheet" />
+
+
+  <script defer src="script.js"></script>
+</head>
+
+<body>
+
+  <header class="navbar">
+    <div class="container nav-flex">
+      <h1 class="logo">Chaimae <span>Mouhda</span></h1>
+      <nav>
+        <a href="#about">À propos</a>
+        <a href="#skills">Compétences</a>
+        <a href="#projects">Projets</a>
+        <a href="#contact" class="btn-outline">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="hero" class="hero">
+    <div class="container hero-flex">
+      <div class="hero-text">
+        <h3>Développeuse Full-Stack</h3>
+        <p>
+          Passionnée par le développement d’applications web modernes et performantes.
+          J’ai eu l’opportunité d’effectuer mon alternance chez <strong>Air France</strong>, où j’ai contribué à la digitalisation d’outils métiers internes en utilisant
+          Angular, Spring Boot et Docker. Cette expérience m’a permis de renforcer mes compétences en développement front-end et back-end, en gestion de projet agile
+          et en travail collaboratif au sein d’équipes techniques exigeantes.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn-primary">Voir mes projets</a>
+          <a href="assets/cv.pdf" class="btn-outline" download>Télécharger mon CV</a>
+        </div>
+      </div>
+
+      <div class="hero-photo">
+        <img src="assets/images/photo.jpg" alt="Chaimae Mouhda" />
+      </div>
+    </div>
+  </section>
+
+
+  <section id="about" class="about section">
+    <div class="container">
+      <h2>À propos</h2>
+      <p class="about-text">
+        Je suis <strong>Chaimae Mouhda</strong>, développeuse Full Stack passionnée par la conception d’applications web modernes, performantes et orientées utilisateur.
+        Durant mes deux années d’alternance au sein d’<strong>Air France-KLM</strong>, j’ai participé à la digitalisation des outils de maintenance aéronautique. Cette expérience
+        m’a permis de travailler sur la migration d’applications critiques vers des solutions web modernes en utilisant <strong>Angular, Java, Spring Boot</strong>, dans un
+        environnement Agile (<strong>Scrum</strong>).
+        J’y ai acquis une solide maîtrise du développement full stack, de la conception d’API REST, de la sécurisation des accès et du travail collaboratif en équipe
+        pluridisciplinaire. Mon rôle impliquait également la rédaction technique, la gestion de version Git/Bitbucket et le suivi projet sur JIRA.
+        J’ai également une première expérience en gestion de projet scientifique à <strong>L’Université Sorbonne Paris Nord</strong>, qui m’a appris la rigueur, l’analyse de
+        données et la méthodologie de travail structurée.
+        Aujourd’hui, je souhaite mettre à profit cette double compétence technique et organisationnelle pour contribuer à des projets innovants où la qualité du code,
+        la performance et l’expérience utilisateur sont au cœur des priorités.
+      </p>
+
+      <div class="about-grid">
+        <div class="card">
+          <h3>🧭 Expérience</h3>
+          <p>2 ans d’alternance chez Air France sur des projets de digitalisation interne.</p>
+        </div>
+        <div class="card">
+          <h3>💡 Stack principale</h3>
+          <p>Java · Spring Boot · Angular · PostgreSQL · Docker · Keycloak</p>
+        </div>
+        <div class="card">
+          <h3>📍 Localisation</h3>
+          <p>Paris, France</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="skills" class="skills section">
+    <div class="container">
+      <h2>Compétences</h2>
+
+      <div class="skills-grid">
+        <div class="skill-card fade-in">
+          <h3>Langages & Frameworks</h3>
+          <ul>
+            <li>Java · TypeScript · JavaScript · C · VBA</li>
+            <li>Spring Boot · Angular · Node.js · Bootstrap</li>
+            <li>HTML5 · CSS3</li>
+          </ul>
+        </div>
+
+        <div class="skill-card fade-in">
+          <h3>Bases de données & Sécurité</h3>
+          <ul>
+            <li>PostgreSQL · Microsoft Access · SQL</li>
+            <li>Keycloak (authentification & rôles utilisateurs)</li>
+            <li>Docker (conteneurisation Dev / Test / Prod)</li>
+          </ul>
+        </div>
+
+        <div class="skill-card fade-in">
+          <h3>Outils & Méthodes</h3>
+          <ul>
+            <li>IntelliJ IDEA · VS Code · STS · WebStorm</li>
+            <li>Gestion de projet Agile (Scrum) · Jira · Trello</li>
+            <li>Modélisation UML · Power BI</li>
+          </ul>
+        </div>
+
+        <div class="skill-card fade-in">
+          <h3>Gestion de versions & Conception</h3>
+          <ul>
+            <li>Git · GitHub · Bitbucket</li>
+            <li>Modélisation de données · Analyse statistique</li>
+          </ul>
+        </div>
+
+        <div class="skill-card fade-in">
+          <h3>Compétences personnelles</h3>
+          <ul>
+            <li>Proactivité · Autonomie · Adaptabilité</li>
+            <li>Esprit d’équipe · Aisance relationnelle</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="projects" class="projects section">
+    <div class="container">
+      <h2>Projets</h2>
+
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">Tous</button>
+        <button class="filter-btn" data-filter="Full-Stack">Full-Stack</button>
+        <button class="filter-btn" data-filter="Front-end">Front-end</button>
+        <button class="filter-btn" data-filter="DevOps">DevOps</button>
+      </div>
+
+      <div id="projects-list" class="projects-grid"></div>
+    </div>
+  </section>
+
+
+  <section id="experience" class="experience section">
+    <div class="container">
+      <h2>Expériences</h2>
+
+      <div class="timeline">
+        <div class="exp-card fade-in">
+          <h3>Développeuse Full Stack (Alternance) — AIR FRANCE KLM</h3>
+          <p class="exp-date">sept. 2023 – Présent — Paris</p>
+          <ul>
+            <li>Refonte et migration d’applications Access vers Angular / Spring Boot pour la maintenance aéronautique.</li>
+            <li>Développement d’API REST et intégration PostgreSQL.</li>
+            <li>Gestion des accès via Keycloak et conteneurisation Docker.</li>
+            <li>Suivi projet via Jira et contribution à Salesforce (support & amélioration continue).</li>
+          </ul>
+          <p class="exp-tech">
+            <strong>Technos :</strong> Java, Spring Boot, Angular, PostgreSQL, Docker, Keycloak, UML, Git, Bitbucket, Jira, Power BI.
+          </p>
+        </div>
+
+        <div class="exp-card fade-in">
+          <h3>Responsable du service Projet (Stage) — Université Sorbonne Paris Nord</h3>
+          <p class="exp-date">mars 2022 – juil. 2022 — Paris</p>
+          <ul>
+            <li>Création d’un service projet pour le suivi des expérimentations scientifiques.</li>
+            <li>Analyse et présentation des données avec Excel & Power BI.</li>
+            <li>Coordination et reporting entre chercheurs et techniciens.</li>
+          </ul>
+          <p class="exp-tech">
+            <strong>Outils :</strong> Excel, Power BI, VBA, PowerPoint, Windows.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="contact" class="contact section">
+    <div class="container">
+      <h2>Contact</h2>
+      <p class="contact-text">Discutons de ton projet ou d’une opportunité professionnelle 💼</p>
+
+      <div class="contact-content">
+
+        <form id="contact-form" action="https://formspree.io/f/mkgpdyey" method="POST">
+          <div class="input-group">
+            <input type="text" name="name" placeholder="Ton nom" required />
+          </div>
+          <div class="input-group">
+            <input type="email" name="email" placeholder="Ton email" required />
+          </div>
+          <div class="input-group">
+            <textarea name="message" rows="5" placeholder="Ton message" required></textarea>
+          </div>
+          <button type="submit" class="btn-primary">Envoyer</button>
+          <p id="form-status" class="form-status">Message envoyé avec succès 💌</p>
+        </form>
+
+ 
+        <div class="contact-info fade-in">
+          <p><strong>Email :</strong> <a href="mailto:mouhda.chaimae@gmail.com">mouhda.chaimae@gmail.com</a></p>
+          <p><strong>LinkedIn :</strong> <a href="https://linkedin.com/in/chaimae-mouhda" target="_blank">linkedin.com/in/chaimae-mouhda</a></p>
+          <p><strong>GitHub :</strong> <a href="https://github.com/chaimaemh" target="_blank">github.com/chaimaemh</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <footer class="footer">
+    <div class="container">
+      <small>© Chaimae Mouhda — Développeuse Full-Stack — Paris</small>
+    </div>
+  </footer>
+</body>
+</html>
